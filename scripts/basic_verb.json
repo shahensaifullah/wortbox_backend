@@ -1,0 +1,501 @@
+{
+  "sections": [
+    {
+      "section_number": 2,
+      "title": "Grundlegende Verben – Basic Verbs 1",
+      "description": "Sehr wichtige deutsche Grundverben für Alltag, Job und Studium.",
+      "words": [
+        {
+          "german": "sein",
+          "english": "to be",
+          "bangla": "হওয়া",
+          "pronunciation_en": "zine",
+          "pronunciation_bn": "জাইন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "bin",
+              "du": "bist",
+              "er/sie/es": "ist",
+              "wir": "sind",
+              "ihr": "seid",
+              "sie/Sie": "sind"
+            },
+            "past_participle": "gewesen",
+            "auxiliary": "sein"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich bin heute im Café. (I am at the café today.)",
+            "present_perfect": "Ich bin schon im Büro gewesen. (I have already been in the office.)",
+            "past_perfect": "Ich war gestern sehr müde gewesen. (I had been very tired yesterday.)",
+            "future": "Ich werde morgen im Homeoffice sein. (I will be in the home office tomorrow.)",
+            "future_perfect": "Ich werde bis 18 Uhr zu Hause gewesen sein. (I will have been at home until 6 p.m.)"
+          },
+          "group_words": [
+            {
+              "phrase": "zu spät sein",
+              "english": "to be too late",
+              "bangla": "অনেক দেরি হয়ে যাওয়া",
+              "pronunciation_en": "tsoo SHPÄT zine",
+              "pronunciation_bn": "ৎসু শ্পেট জাইন",
+              "example": "Du darfst zur Schicht nicht zu spät sein. (You must not be too late for the shift.)"
+            },
+            {
+              "phrase": "im Stress sein",
+              "english": "to be stressed",
+              "bangla": "চাপে থাকা",
+              "pronunciation_en": "im SHTRESS zine",
+              "pronunciation_bn": "ইম শ্ট্রেস জাইন",
+              "example": "Im Café kann man schnell im Stress sein. (In the café you can quickly be stressed.)"
+            }
+          ]
+        },
+        {
+          "german": "haben",
+          "english": "to have",
+          "bangla": "থাকা / থাকা আছে",
+          "pronunciation_en": "HAH-ben",
+          "pronunciation_bn": "হাবেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "habe",
+              "du": "hast",
+              "er/sie/es": "hat",
+              "wir": "haben",
+              "ihr": "habt",
+              "sie/Sie": "haben"
+            },
+            "past_participle": "gehabt",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich habe heute eine lange Schicht. (I have a long shift today.)",
+            "present_perfect": "Ich habe viel zu tun gehabt. (I have had a lot to do.)",
+            "past_perfect": "Ich hatte schon eine Pause gehabt. (I had already had a break.)",
+            "future": "Ich werde morgen frei haben. (I will have a day off tomorrow.)",
+            "future_perfect": "Ich werde genug Zeit gehabt haben. (I will have had enough time.)"
+          },
+          "group_words": [
+            {
+              "phrase": "Zeit haben",
+              "english": "to have time",
+              "bangla": "সময় থাকা",
+              "pronunciation_en": "TSITE HAH-ben",
+              "pronunciation_bn": "ৎসাইট হাবেন",
+              "example": "Heute habe ich keine Zeit. (Today I have no time.)"
+            },
+            {
+              "phrase": "Feierabend haben",
+              "english": "to be off work / end of work day",
+              "bangla": "কাজ শেষ হওয়া",
+              "pronunciation_en": "FYE-er-ah-bent HAH-ben",
+              "pronunciation_bn": "ফাইয়ার-আবেন্ট হাবেন",
+              "example": "Um 21 Uhr habe ich Feierabend. (At 9 p.m. I finish work.)"
+            }
+          ]
+        },
+        {
+          "german": "machen",
+          "english": "to do / to make",
+          "bangla": "করা / বানানো",
+          "pronunciation_en": "MAH-khen",
+          "pronunciation_bn": "মাখেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "mache",
+              "du": "machst",
+              "er/sie/es": "macht",
+              "wir": "machen",
+              "ihr": "macht",
+              "sie/Sie": "machen"
+            },
+            "past_participle": "gemacht",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich mache den Kaffee fertig. (I am finishing the coffee.)",
+            "present_perfect": "Ich habe den Abwasch schon gemacht. (I have already done the dishes.)",
+            "past_perfect": "Ich hatte die Aufgabe schon gemacht. (I had already done the task.)",
+            "future": "Ich werde später noch den Bericht machen. (I will do the report later.)",
+            "future_perfect": "Ich werde alles rechtzeitig gemacht haben. (I will have done everything on time.)"
+          },
+          "group_words": [
+            {
+              "phrase": "Fehler machen",
+              "english": "to make mistakes",
+              "bangla": "ভুল করা",
+              "pronunciation_en": "FAY-ler MAH-khen",
+              "pronunciation_bn": "ফে-লার মাখেন",
+              "example": "Am Anfang macht jeder Fehler. (At the beginning everyone makes mistakes.)"
+            },
+            {
+              "phrase": "Pause machen",
+              "english": "to take a break",
+              "bangla": "বিরতি নেওয়া",
+              "pronunciation_en": "PAU-ze MAH-khen",
+              "pronunciation_bn": "পাউ-জে মাখেন",
+              "example": "Wir machen um 12 Uhr eine Pause. (We take a break at 12 o'clock.)"
+            }
+          ]
+        },
+        {
+          "german": "gehen",
+          "english": "to go",
+          "bangla": "যাওয়া",
+          "pronunciation_en": "GAY-en",
+          "pronunciation_bn": "গে-এন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "gehe",
+              "du": "gehst",
+              "er/sie/es": "geht",
+              "wir": "gehen",
+              "ihr": "geht",
+              "sie/Sie": "gehen"
+            },
+            "past_participle": "gegangen",
+            "auxiliary": "sein"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich gehe zur Arbeit. (I am going to work.)",
+            "present_perfect": "Ich bin schon nach Hause gegangen. (I have already gone home.)",
+            "past_perfect": "Ich war früher ins Bett gegangen. (I had gone to bed earlier.)",
+            "future": "Ich werde später einkaufen gehen. (I will go shopping later.)",
+            "future_perfect": "Ich werde bis 20 Uhr gegangen sein. (I will have left by 8 p.m.)"
+          },
+          "group_words": [
+            {
+              "phrase": "zur Uni gehen",
+              "english": "to go to university",
+              "bangla": "বিশ্ববিদ্যালয়ে যাওয়া",
+              "pronunciation_en": "tsoo OO-ni GAY-en",
+              "pronunciation_bn": "ৎসু উনি গে-এন",
+              "example": "Ich gehe morgens zur Uni. (I go to university in the morning.)"
+            },
+            {
+              "phrase": "ins Bett gehen",
+              "english": "to go to bed",
+              "bangla": "ঘুমাতে যাওয়া",
+              "pronunciation_en": "ins BETT GAY-en",
+              "pronunciation_bn": "ইন্স বেট গে-এন",
+              "example": "Nach der Spätschicht gehe ich spät ins Bett. (After the late shift I go to bed late.)"
+            }
+          ]
+        },
+        {
+          "german": "kommen",
+          "english": "to come",
+          "bangla": "আসা",
+          "pronunciation_en": "KOM-men",
+          "pronunciation_bn": "কোমেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "komme",
+              "du": "kommst",
+              "er/sie/es": "kommt",
+              "wir": "kommen",
+              "ihr": "kommt",
+              "sie/Sie": "kommen"
+            },
+            "past_participle": "gekommen",
+            "auxiliary": "sein"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Der Bus kommt gleich. (The bus is coming soon.)",
+            "present_perfect": "Ich bin pünktlich gekommen. (I have come on time.)",
+            "past_perfect": "Ich war früher als alle gekommen. (I had arrived earlier than everyone.)",
+            "future": "Ich werde etwas später kommen. (I will come a bit later.)",
+            "future_perfect": "Ich werde bis 9 Uhr gekommen sein. (I will have arrived by 9 o'clock.)"
+          },
+          "group_words": [
+            {
+              "phrase": "zu spät kommen",
+              "english": "to come too late",
+              "bangla": "অনেক দেরিতে আসা",
+              "pronunciation_en": "tsoo SHPÄT KOM-men",
+              "pronunciation_bn": "ৎসু শ্পেট কোমেন",
+              "example": "Du darfst nicht zu spät zur Schicht kommen. (You must not come too late for the shift.)"
+            },
+            {
+              "phrase": "pünktlich kommen",
+              "english": "to come on time",
+              "bangla": "সময়মতো আসা",
+              "pronunciation_en": "PÜNKT-likh KOM-men",
+              "pronunciation_bn": "প্যুঙ্ক্ট-লিশ কোমেন",
+              "example": "Bitte kommen Sie pünktlich zum Termin. (Please come on time to the appointment.)"
+            }
+          ]
+        },
+        {
+          "german": "sehen",
+          "english": "to see",
+          "bangla": "দেখা",
+          "pronunciation_en": "ZAY-en",
+          "pronunciation_bn": "জে-এন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "sehe",
+              "du": "siehst",
+              "er/sie/es": "sieht",
+              "wir": "sehen",
+              "ihr": "seht",
+              "sie/Sie": "sehen"
+            },
+            "past_participle": "gesehen",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich sehe den Chef im Büro. (I see the boss in the office.)",
+            "present_perfect": "Ich habe den Fehler im Code gesehen. (I have seen the bug in the code.)",
+            "past_perfect": "Ich hatte das Problem schon gesehen. (I had already seen the problem.)",
+            "future": "Ich werde morgen meinen Kollegen wieder sehen. (I will see my colleague again tomorrow.)",
+            "future_perfect": "Ich werde alles gesehen haben. (I will have seen everything.)"
+          },
+          "group_words": [
+            {
+              "phrase": "gut sehen",
+              "english": "to see well",
+              "bangla": "ভালোভাবে দেখতে পারা",
+              "pronunciation_en": "GOOT ZAY-en",
+              "pronunciation_bn": "গুট জে-এন",
+              "example": "Ohne Brille kann ich nicht gut sehen. (Without glasses I cannot see well.)"
+            },
+            {
+              "phrase": "sich wiedersehen",
+              "english": "to see each other again",
+              "bangla": "আবার দেখা হওয়া",
+              "pronunciation_en": "zikh VEE-der-ZAY-en",
+              "pronunciation_bn": "জিখ ভি-ডার-জে-এন",
+              "example": "Wir werden uns morgen im Meeting wiedersehen. (We will see each other again tomorrow in the meeting.)"
+            }
+          ]
+        },
+        {
+          "german": "sprechen",
+          "english": "to speak",
+          "bangla": "কথা বলা",
+          "pronunciation_en": "SHPRECH-en",
+          "pronunciation_bn": "শ্‌প্রেখেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "spreche",
+              "du": "sprichst",
+              "er/sie/es": "spricht",
+              "wir": "sprechen",
+              "ihr": "sprecht",
+              "sie/Sie": "sprechen"
+            },
+            "past_participle": "gesprochen",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich spreche mit dem Kunden. (I am speaking with the customer.)",
+            "present_perfect": "Ich habe mit meinem Chef gesprochen. (I have spoken with my boss.)",
+            "past_perfect": "Ich hatte schon mit ihr gesprochen. (I had already spoken with her.)",
+            "future": "Ich werde morgen mit dir sprechen. (I will speak with you tomorrow.)",
+            "future_perfect": "Ich werde mit allen gesprochen haben. (I will have spoken with everyone.)"
+          },
+          "group_words": [
+            {
+              "phrase": "Deutsch sprechen",
+              "english": "to speak German",
+              "bangla": "জার্মান ভাষায় কথা বলা",
+              "pronunciation_en": "DOYTSCH SHPRECH-en",
+              "pronunciation_bn": "ডয়চ শ্‌প্রেখেন",
+              "example": "Wir sprechen in der Firma meistens Deutsch. (We mostly speak German in the company.)"
+            },
+            {
+              "phrase": "leise sprechen",
+              "english": "to speak quietly",
+              "bangla": "ধীরে কথা বলা",
+              "pronunciation_en": "LIZE-eh SHPRECH-en",
+              "pronunciation_bn": "লাইজে শ্‌প্রেখেন",
+              "example": "Bitte sprechen Sie leise im Büro. (Please speak quietly in the office.)"
+            }
+          ]
+        },
+        {
+          "german": "verstehen",
+          "english": "to understand",
+          "bangla": "বোঝা",
+          "pronunciation_en": "fer-SHTAY-en",
+          "pronunciation_bn": "ফেয়ার-শ্টে-এন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "verstehe",
+              "du": "verstehst",
+              "er/sie/es": "versteht",
+              "wir": "verstehen",
+              "ihr": "versteht",
+              "sie/Sie": "verstehen"
+            },
+            "past_participle": "verstanden",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich verstehe die Anweisungen. (I understand the instructions.)",
+            "present_perfect": "Ich habe die Aufgabe gut verstanden. (I have understood the task well.)",
+            "past_perfect": "Ich hatte die Regel schon verstanden. (I had already understood the rule.)",
+            "future": "Ich werde das bald besser verstehen. (I will understand this better soon.)",
+            "future_perfect": "Ich werde alles verstanden haben. (I will have understood everything.)"
+          },
+          "group_words": [
+            {
+              "phrase": "nichts verstehen",
+              "english": "to understand nothing",
+              "bangla": "কিছুই না বোঝা",
+              "pronunciation_en": "NIKHTS fer-SHTAY-en",
+              "pronunciation_bn": "নিখ্‌ট্‌স ফেয়ার-শ্টে-এন",
+              "example": "Am Anfang verstehe ich fast nichts. (At the beginning I understand almost nothing.)"
+            },
+            {
+              "phrase": "gut verstehen",
+              "english": "to understand well",
+              "bangla": "ভালোভাবে বোঝা",
+              "pronunciation_en": "GOOT fer-SHTAY-en",
+              "pronunciation_bn": "গুট ফেয়ার-শ্টে-এন",
+              "example": "Mit Übung wirst du die Sprache gut verstehen. (With practice you will understand the language well.)"
+            }
+          ]
+        },
+        {
+          "german": "arbeiten",
+          "english": "to work",
+          "bangla": "কাজ করা",
+          "pronunciation_en": "AR-bai-ten",
+          "pronunciation_bn": "আর-বাই-টেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "arbeite",
+              "du": "arbeitest",
+              "er/sie/es": "arbeitet",
+              "wir": "arbeiten",
+              "ihr": "arbeitet",
+              "sie/Sie": "arbeiten"
+            },
+            "past_participle": "gearbeitet",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich arbeite in einem Café. (I work in a café.)",
+            "present_perfect": "Ich habe heute acht Stunden gearbeitet. (I have worked eight hours today.)",
+            "past_perfect": "Ich hatte schon viel gearbeitet, bevor der Chef kam. (I had already worked a lot before the boss came.)",
+            "future": "Ich werde morgen im Büro arbeiten. (I will work in the office tomorrow.)",
+            "future_perfect": "Ich werde bis 18 Uhr gearbeitet haben. (I will have worked until 6 p.m.)"
+          },
+          "group_words": [
+            {
+              "phrase": "Teilzeit arbeiten",
+              "english": "to work part-time",
+              "bangla": "খণ্ডকালীন কাজ করা",
+              "pronunciation_en": "TYLE-tsite AR-bai-ten",
+              "pronunciation_bn": "টাই্‌ল-ৎসাইট আর-বাই-টেন",
+              "example": "Viele Studierende arbeiten Teilzeit. (Many students work part-time.)"
+            },
+            {
+              "phrase": "im Homeoffice arbeiten",
+              "english": "to work from home",
+              "bangla": "বাড়ি থেকে কাজ করা",
+              "pronunciation_en": "im HOME-of-fis AR-bai-ten",
+              "pronunciation_bn": "ইম হোম-অফিস আর-বাই-টেন",
+              "example": "Ich arbeite zweimal pro Woche im Homeoffice. (I work from home twice a week.)"
+            }
+          ]
+        },
+        {
+          "german": "essen",
+          "english": "to eat",
+          "bangla": "খাওয়া",
+          "pronunciation_en": "ES-sen",
+          "pronunciation_bn": "এসেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "esse",
+              "du": "isst",
+              "er/sie/es": "isst",
+              "wir": "essen",
+              "ihr": "esst",
+              "sie/Sie": "essen"
+            },
+            "past_participle": "gegessen",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple": "Ich esse in der Pause ein Sandwich. (I eat a sandwich during the break.)",
+            "present_perfect": "Ich habe schon zu Mittag gegessen. (I have already eaten lunch.)",
+            "past_perfect": "Ich hatte früher gegessen, bevor ich arbeiten ging. (I had eaten earlier before I went to work.)",
+            "future": "Ich werde nach der Schicht essen. (I will eat after the shift.)",
+            "future_perfect": "Ich werde bis 14 Uhr gegessen haben. (I will have eaten by 2 p.m.)"
+          },
+          "group_words": [
+            {
+              "phrase": "gesund essen",
+              "english": "to eat healthy",
+              "bangla": "স্বাস্থ্যকর খাবার খাওয়া",
+              "pronunciation_en": "ge-ZUND ES-sen",
+              "pronunciation_bn": "গেজুন্ড এসেন",
+              "example": "Ich versuche, gesund zu essen. (I try to eat healthy.)"
+            },
+            {
+              "phrase": "unterwegs essen",
+              "english": "to eat on the way",
+              "bangla": "রাস্তায় কিছু খাওয়া",
+              "pronunciation_en": "UN-ter-VEGS ES-sen",
+              "pronunciation_bn": "উন্টার-ভেগ্‌স এসেন",
+              "example": "Auf dem Weg zur Uni esse ich oft unterwegs. (On the way to university I often eat on the way.)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "sections": [
+    {
+      "section_number": 1,
+      "title": "Everyday Basics",
+      "description": "Essential verbs and nouns for daily life, cafés, and the workplace.",
+      "words": [
+        {
+          "german": "arbeiten",
+          "english": "to work",
+          "bangla": "কাজ করা",
+          "pronunciation_en": "AR-by-ten",
+          "pronunciation_bn": "আর-বাই-টেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "arbeite",
+              "du": "arbeitest",
+              "er/sie/es": "arbeitet",
+              "wir": "arbeiten",
+              "ihr": "arbeitet",
+              "sie/Sie": "arbeiten"
+            },
+            "past_participle": "gearbeitet",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple":  "Ich arbeite heute im Café. (I work in the café today.)",
+            "present_perfect": "Ich habe gestern gearbeitet. (I worked / have worked yesterday.)",
+            "past_perfect":    "Ich hatte dort drei Jahre gearbeitet. (I had worked there for three years.)",
+            "future":          "Ich werde morgen im Büro arbeiten. (I will work in the office tomorrow.)",
+            "future_perfect":  "Ich werde das bis Freitag erledigt haben. (I will have finished it by Friday.)"
+          },
+          "group_words": [
+            {
+              "phrase": "Vollzeit arbeiten",
+              "english": "to work full-time",
+              "bangla": "পূর্ণকালীন কাজ করা",
+              "pronunciation_en": "FOLL-tsait AR-by-ten",
+              "pronunciation_bn": "ফোল-সাইট আর-বাই-টেন",
+              "example": "Ich arbeite Vollzeit als Entwickler. (I work full-time as a developer.)"
+            },
+            {
+              "phrase": "Teilzeit arbeiten",
+              "english": "to work part-time",
+              "bangla": "খণ্ডকালীন কাজ করা",
+              "pronunciation_en": "TAIL-tsait AR-by-ten",
+              "pronunciation_bn": "টাইল-সাইট আর-বাই-টেন",
+              "example": "Ich arbeite Teilzeit im Café. (I work part-time in the café.)"
+            }
+          ]
+        },
+        {
+          "german": "bestellen",
+          "english": "to order",
+          "bangla": "অর্ডার করা",
+          "pronunciation_en": "beh-SHTEL-en",
+          "pronunciation_bn": "বে-শটেল-এন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "bestelle",
+              "du": "bestellst",
+              "er/sie/es": "bestellt",
+              "wir": "bestellen",
+              "ihr": "bestellt",
+              "sie/Sie": "bestellen"
+            },
+            "past_participle": "bestellt",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple":  "Der Kunde bestellt einen Kaffee. (The customer orders a coffee.)",
+            "present_perfect": "Ich habe das Essen bestellt. (I have ordered the food.)",
+            "past_perfect":    "Er hatte das Buch bestellt, bevor es ausverkauft war. (He had ordered the book before it sold out.)",
+            "future":          "Ich werde morgen früh einen Kaffee bestellen. (I will order a coffee tomorrow morning.)",
+            "future_perfect":  "Sie werden die Bestellung bis Montag erhalten haben. (They will have received the order by Monday.)"
+          },
+          "group_words": [
+            {
+              "phrase": "online bestellen",
+              "english": "to order online",
+              "bangla": "অনলাইনে অর্ডার করা",
+              "pronunciation_en": "ON-line beh-SHTEL-en",
+              "pronunciation_bn": "অন-লাইন বে-শটেল-এন",
+              "example": "Ich bestelle das Essen online. (I order the food online.)"
+            }
+          ]
+        },
+        {
+          "german": "der Kollege",
+          "english": "the colleague (male)",
+          "bangla": "সহকর্মী (পুরুষ)",
+          "pronunciation_en": "dair ko-LAY-geh",
+          "pronunciation_bn": "দার কো-লে-গে",
+          "type": "noun",
+          "article": "der",
+          "plural": "die Kollegen",
+          "conjugation": null,
+          "cases": {
+            "nominative": "der Kollege",
+            "accusative": "den Kollegen",
+            "dative":     "dem Kollegen",
+            "genitive":   "des Kollegen"
+          },
+          "case_sentences": {
+            "nominative": "Der Kollege ist sehr freundlich. (The colleague is very friendly.)",
+            "accusative": "Ich treffe den Kollegen morgen. (I am meeting the colleague tomorrow.)",
+            "dative":     "Ich helfe dem Kollegen beim Projekt. (I help the colleague with the project.)",
+            "genitive":   "Das ist das Büro des Kollegen. (That is the colleague's office.)"
+          },
+          "sentences": {
+            "present_simple":  "Mein Kollege arbeitet sehr schnell. (My colleague works very fast.)",
+            "present_perfect": "Mein Kollege hat mir geholfen. (My colleague has helped me.)",
+            "past_perfect":    "Mein Kollege hatte das Projekt bereits begonnen. (My colleague had already started the project.)",
+            "future":          "Mein Kollege wird das Meeting leiten. (My colleague will lead the meeting.)",
+            "future_perfect":  "Mein Kollege wird den Bericht bis dann fertig haben. (My colleague will have finished the report by then.)"
+          },
+          "group_words": [
+            {
+              "phrase": "mit dem Kollegen sprechen",
+              "english": "to speak with the colleague",
+              "bangla": "সহকর্মীর সাথে কথা বলা",
+              "pronunciation_en": "mit daym ko-LAY-gen SHPREH-chen",
+              "pronunciation_bn": "মিট ডাইম কো-লে-গেন শ্প্রে-খেন",
+              "example": "Ich spreche täglich mit dem Kollegen. (I speak with the colleague daily.)"
+            }
+          ]
+        },
+        {
+          "german": "helfen",
+          "english": "to help",
+          "bangla": "সাহায্য করা",
+          "pronunciation_en": "HEL-fen",
+          "pronunciation_bn": "হেল-ফেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "helfe",
+              "du": "hilfst",
+              "er/sie/es": "hilft",
+              "wir": "helfen",
+              "ihr": "helft",
+              "sie/Sie": "helfen"
+            },
+            "past_participle": "geholfen",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple":  "Kann ich Ihnen helfen? (Can I help you?)",
+            "present_perfect": "Er hat mir geholfen, den Fehler zu finden. (He has helped me find the error.)",
+            "past_perfect":    "Sie hatte ihrem Team geholfen, bevor sie krank wurde. (She had helped her team before she got sick.)",
+            "future":          "Ich werde dir beim Reinigen helfen. (I will help you with the cleaning.)",
+            "future_perfect":  "Er wird ihr bis dahin geholfen haben. (He will have helped her by then.)"
+          },
+          "group_words": [
+            {
+              "phrase": "gerne helfen",
+              "english": "to gladly help",
+              "bangla": "সানন্দে সাহায্য করা",
+              "pronunciation_en": "GAIR-neh HEL-fen",
+              "pronunciation_bn": "গার-নে হেল-ফেন",
+              "example": "Ich helfe Ihnen gerne! (I am glad to help you!)"
+            }
+          ]
+        },
+        {
+          "german": "die Schicht",
+          "english": "the shift (work shift)",
+          "bangla": "শিফট / কর্মকাল",
+          "pronunciation_en": "dee SHICHT",
+          "pronunciation_bn": "ডি শিখট",
+          "type": "noun",
+          "article": "die",
+          "plural": "die Schichten",
+          "conjugation": null,
+          "cases": {
+            "nominative": "die Schicht",
+            "accusative": "die Schicht",
+            "dative":     "der Schicht",
+            "genitive":   "der Schicht"
+          },
+          "case_sentences": {
+            "nominative": "Die Schicht beginnt um 8 Uhr. (The shift starts at 8.)",
+            "accusative": "Ich mache diese Schicht. (I am doing this shift.)",
+            "dative":     "Während der Schicht bin ich sehr beschäftigt. (During the shift I am very busy.)",
+            "genitive":   "Das Ende der Schicht ist um 16 Uhr. (The end of the shift is at 4 PM.)"
+          },
+          "sentences": {
+            "present_simple":  "Meine Schicht beginnt um 8 Uhr. (My shift starts at 8 o'clock.)",
+            "present_perfect": "Die Schicht hat lange gedauert. (The shift has lasted a long time.)",
+            "past_perfect":    "Er hatte die Nachtschicht gemacht. (He had done the night shift.)",
+            "future":          "Ich werde die Frühschicht machen. (I will do the early shift.)",
+            "future_perfect":  "Sie wird die Schicht bis dann beendet haben. (She will have finished the shift by then.)"
+          },
+          "group_words": [
+            {
+              "phrase": "Frühschicht / Spätschicht",
+              "english": "early shift / late shift",
+              "bangla": "সকালের শিফট / বিকেলের শিফট",
+              "pronunciation_en": "FROO-shicht / SHPAYT-shicht",
+              "pronunciation_bn": "ফ্রু-শিখট / শপেট-শিখট",
+              "example": "Ich bevorzuge die Frühschicht. (I prefer the early shift.)"
+            }
+          ]
+        },
+        {
+          "german": "der Fehler",
+          "english": "the error / mistake",
+          "bangla": "ভুল / ত্রুটি",
+          "pronunciation_en": "dair FAY-ler",
+          "pronunciation_bn": "দার ফে-লার",
+          "type": "noun",
+          "article": "der",
+          "plural": "die Fehler",
+          "conjugation": null,
+          "cases": {
+            "nominative": "der Fehler",
+            "accusative": "den Fehler",
+            "dative":     "dem Fehler",
+            "genitive":   "des Fehlers"
+          },
+          "case_sentences": {
+            "nominative": "Der Fehler ist im Code. (The error is in the code.)",
+            "accusative": "Ich habe den Fehler gefunden. (I found the error.)",
+            "dative":     "Wegen dem Fehler funktioniert die App nicht. (Because of the error the app does not work.)",
+            "genitive":   "Die Ursache des Fehlers ist unbekannt. (The cause of the error is unknown.)"
+          },
+          "sentences": {
+            "present_simple":  "Es gibt einen Fehler im System. (There is an error in the system.)",
+            "present_perfect": "Ich habe den Fehler behoben. (I have fixed the error.)",
+            "past_perfect":    "Der Entwickler hatte den Fehler schon gemeldet. (The developer had already reported the error.)",
+            "future":          "Wir werden den Fehler morgen beheben. (We will fix the error tomorrow.)",
+            "future_perfect":  "Das Team wird den Fehler bis Freitag behoben haben. (The team will have fixed the error by Friday.)"
+          },
+          "group_words": [
+            {
+              "phrase": "einen Fehler machen",
+              "english": "to make a mistake",
+              "bangla": "ভুল করা",
+              "pronunciation_en": "AI-nen FAY-ler MA-chen",
+              "pronunciation_bn": "আই-নেন ফে-লার মা-খেন",
+              "example": "Jeder macht manchmal einen Fehler. (Everyone makes a mistake sometimes.)"
+            },
+            {
+              "phrase": "Fehler beheben",
+              "english": "to fix an error",
+              "bangla": "ভুল ঠিক করা",
+              "pronunciation_en": "FAY-ler beh-HAY-ben",
+              "pronunciation_bn": "ফে-লার বে-হে-বেন",
+              "example": "Kannst du den Fehler beheben? (Can you fix the error?)"
+            }
+          ]
+        },
+        {
+          "german": "pünktlich",
+          "english": "on time / punctual",
+          "bangla": "সময়মতো / সময়নিষ্ঠ",
+          "pronunciation_en": "PÜNGKT-likh",
+          "pronunciation_bn": "পুংক্ট-লিখ",
+          "type": "adjective",
+          "article": "",
+          "plural": "",
+          "conjugation": null,
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple":  "Ich bin immer pünktlich. (I am always on time.)",
+            "present_perfect": "Der Zug ist heute pünktlich angekommen. (The train has arrived on time today.)",
+            "past_perfect":    "Er war noch nie pünktlich gewesen. (He had never been on time.)",
+            "future":          "Ich werde morgen pünktlich sein. (I will be on time tomorrow.)",
+            "future_perfect":  "Sie wird pünktlich angekommen sein. (She will have arrived on time.)"
+          },
+          "group_words": [
+            {
+              "phrase": "pünktlich ankommen",
+              "english": "to arrive on time",
+              "bangla": "সময়মতো পৌঁছানো",
+              "pronunciation_en": "PÜNGKT-likh AN-ko-men",
+              "pronunciation_bn": "পুংক্ট-লিখ আন-কো-মেন",
+              "example": "Ich komme immer pünktlich zur Arbeit an. (I always arrive at work on time.)"
+            }
+          ]
+        },
+        {
+          "german": "erklären",
+          "english": "to explain",
+          "bangla": "ব্যাখ্যা করা",
+          "pronunciation_en": "air-KLAIR-en",
+          "pronunciation_bn": "আইর-ক্লে-রেন",
+          "type": "verb",
+          "article": "",
+          "plural": "",
+          "conjugation": {
+            "present": {
+              "ich": "erkläre",
+              "du": "erklärst",
+              "er/sie/es": "erklärt",
+              "wir": "erklären",
+              "ihr": "erklärt",
+              "sie/Sie": "erklären"
+            },
+            "past_participle": "erklärt",
+            "auxiliary": "haben"
+          },
+          "cases": null,
+          "case_sentences": null,
+          "sentences": {
+            "present_simple":  "Kannst du das nochmal erklären? (Can you explain that again?)",
+            "present_perfect": "Der Chef hat die Aufgabe erklärt. (The boss has explained the task.)",
+            "past_perfect":    "Er hatte die Regeln schon erklärt. (He had already explained the rules.)",
+            "future":          "Ich werde die API morgen erklären. (I will explain the API tomorrow.)",
+            "future_perfect":  "Sie wird alles bis dann erklärt haben. (She will have explained everything by then.)"
+          },
+          "group_words": [
+            {
+              "phrase": "kurz erklären",
+              "english": "to explain briefly",
+              "bangla": "সংক্ষেপে ব্যাখ্যা করা",
+              "pronunciation_en": "kurtz air-KLAIR-en",
+              "pronunciation_bn": "কুর্টস আইর-ক্লে-রেন",
+              "example": "Kannst du es kurz erklären? (Can you explain it briefly?)"
+            }
+          ]
+        },
+        {
+          "german": "die Aufgabe",
+          "english": "the task / assignment",
+          "bangla": "কাজ / দায়িত্ব",
+          "pronunciation_en": "dee OWF-gah-beh",
+          "pronunciation_bn": "ডি আউফ-গা-বে",
+          "type": "noun",
+          "article": "die",
+          "plural": "die Aufgaben",
+          "conjugation": null,
+          "cases": {
+            "nominative": "die Aufgabe",
+            "accusative": "die Aufgabe",
+            "dative":     "der Aufgabe",
+            "genitive":   "der Aufgabe"
+          },
+          "case_sentences": {
+            "nominative": "Die Aufgabe ist klar. (The task is clear.)",
+            "accusative": "Ich erledige die Aufgabe. (I complete the task.)",
+            "dative":     "Ich arbeite an der Aufgabe. (I work on the task.)",
+            "genitive":   "Die Schwierigkeit der Aufgabe ist hoch. (The difficulty of the task is high.)"
+          },
+          "sentences": {
+            "present_simple":  "Die Aufgabe ist nicht schwer. (The task is not difficult.)",
+            "present_perfect": "Ich habe die Aufgabe erledigt. (I have completed the task.)",
+            "past_perfect":    "Er hatte die Aufgabe schon begonnen. (He had already started the task.)",
+            "future":          "Ich werde die Aufgabe bis Freitag fertig machen. (I will finish the task by Friday.)",
+            "future_perfect":  "Sie wird die Aufgabe bis dann abgeschlossen haben. (She will have completed the task by then.)"
+          },
+          "group_words": [
+            {
+              "phrase": "Aufgabe erledigen",
+              "english": "to complete a task",
+              "bangla": "কাজ সম্পন্ন করা",
+              "pronunciation_en": "OWF-gah-beh air-LAY-di-gen",
+              "pronunciation_bn": "আউফ-গা-বে আইর-লে-ডি-গেন",
+              "example": "Ich muss diese Aufgabe noch erledigen. (I still need to complete this task.)"
+            }
+          ]
+        },
+        {
+          "german": "das Meeting",
+          "english": "the meeting",
+          "bangla": "সভা / মিটিং",
+          "pronunciation_en": "das MEE-ting",
+          "pronunciation_bn": "দাস মি-টিং",
+          "type": "noun",
+          "article": "das",
+          "plural": "die Meetings",
+          "conjugation": null,
+          "cases": {
+            "nominative": "das Meeting",
+            "accusative": "das Meeting",
+            "dative":     "dem Meeting",
+            "genitive":   "des Meetings"
+          },
+          "case_sentences": {
+            "nominative": "Das Meeting beginnt um 9. (The meeting starts at 9.)",
+            "accusative": "Ich besuche das Meeting. (I attend the meeting.)",
+            "dative":     "Im Meeting besprechen wir alles. (In the meeting we discuss everything.)",
+            "genitive":   "Die Agenda des Meetings ist fertig. (The agenda of the meeting is ready.)"
+          },
+          "sentences": {
+            "present_simple":  "Das Meeting beginnt um 9 Uhr. (The meeting starts at 9 o'clock.)",
+            "present_perfect": "Das Meeting hat zwei Stunden gedauert. (The meeting has lasted two hours.)",
+            "past_perfect":    "Das Meeting hatte bereits begonnen, als ich ankam. (The meeting had already started when I arrived.)",
+            "future":          "Wir werden morgen ein Meeting haben. (We will have a meeting tomorrow.)",
+            "future_perfect":  "Das Meeting wird bis 11 Uhr beendet sein. (The meeting will have ended by 11.)"
+          },
+          "group_words": [
+            {
+              "phrase": "an einem Meeting teilnehmen",
+              "english": "to attend a meeting",
+              "bangla": "মিটিংয়ে অংশগ্রহণ করা",
+              "pronunciation_en": "an AI-nem MEE-ting TAIL-nay-men",
+              "pronunciation_bn": "আন আই-নেম মি-টিং টাইল-নে-মেন",
+              "example": "Ich nehme an dem Meeting teil. (I attend the meeting.)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
